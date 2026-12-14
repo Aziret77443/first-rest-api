@@ -67,10 +67,6 @@ The following operations were tested successfully:
 - HTTP 404 – Product not found
 - H2 database verification
 
-### Screenshots
-
-Application testing screenshots will be provided here.
-
 ### Project Status
 
 Completed and tested successfully.
@@ -78,3 +74,25 @@ Completed and tested successfully.
 ### University
 
 Vistula University, Warsaw, Poland.
+## Testing Screenshots
+
+### 1. Swagger UI
+![Swagger UI](swagger.png)
+
+### 2. Create Product - POST
+![Create Product](post.png)
+
+### 3. Get Product by ID - GET
+![Get Product](get-product.png)
+
+### 4. Get All Products - GET
+![Get All Products](get-all-products.png)
+
+### 5. Update Product - PUT
+![Update Product](update-product.png)
+
+### 6. Delete Product - DELETE
+![Delete Product](delete-product.png)
+
+### 7. H2 Database
+![H2 Database](h2-database.png)
