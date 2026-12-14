@@ -1,0 +1,80 @@
+# First REST API
+
+## Java Programming – Exercise 16 – Task 2
+
+### Project Description
+
+A RESTful web application developed using Spring Boot for the Java Programming course at Vistula University. The application provides CRUD operations for product management using a relational database.
+
+### Technologies Used
+
+- Java 17
+- Spring Boot
+- Spring Web
+- Spring Data JPA
+- Hibernate
+- H2 Database
+- Swagger / OpenAPI
+- Maven
+- IntelliJ IDEA
+
+### Implemented Features
+
+- Create a new product (POST)
+- Retrieve a product by ID (GET)
+- Retrieve all products (GET)
+- Update an existing product (PUT)
+- Delete a product (DELETE)
+- Exception handling with HTTP 404 responses
+- Database integration using Spring Data JPA
+- Interactive API documentation using Swagger UI
+
+### How to Run
+
+1. Clone this repository.
+2. Open the project in IntelliJ IDEA.
+3. Load the Maven dependencies.
+4. Run FirstRestApApplication.java.
+
+### Application URLs
+
+- Swagger UI: http://localhost:8080/swagger-ui/index.html
+- H2 Console: http://localhost:8080/console
+
+### Database Configuration
+
+- Database: H2
+- JDBC URL: jdbc:h2:mem:testdb
+- Storage: In-memory database
+
+### Theoretical Question – JpaRepository
+
+ProductRepository extends JpaRepository<Product, Long>.
+
+JpaRepository provides standard CRUD methods such as save(), findById(), findAll(), and deleteById().
+
+Spring Data JPA automatically creates the repository implementation at runtime. Therefore, these methods do not need to be implemented manually.
+
+### Testing
+
+The following operations were tested successfully:
+
+- POST – Create product
+- GET – Retrieve product by ID
+- GET – Retrieve all products
+- PUT – Update product
+- DELETE – Remove product
+- HTTP 404 – Product not found
+- H2 database verification
+
+### Screenshots
+
+Application testing screenshots will be provided here.
+
+### Project Status
+
+Completed and tested successfully.
+
+### University
+
+Vistula University, Warsaw, Poland.
