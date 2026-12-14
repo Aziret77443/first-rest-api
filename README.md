@@ -96,3 +96,6 @@ Vistula University, Warsaw, Poland.
 
 ### 7. H2 Database
 ![H2 Database](h2-database.png)
+
+### 8. Exception Handling - 404 Not Found
+![Exception Handling](exception-404.png)
